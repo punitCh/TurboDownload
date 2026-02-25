@@ -1,0 +1,28 @@
+# -----------------------------
+# 1. React UI Ignores
+# -----------------------------
+1_React_UI/node_modules/
+1_React_UI/dist/
+.env
+
+# -----------------------------
+# 2. .NET Vault Ignores
+# -----------------------------
+2_DotNet_API/**/[Bb]in/
+2_DotNet_API/**/[Oo]bj/
+*.sqlite
+*.db
+
+# -----------------------------
+# 3. Python Agent Ignores
+# -----------------------------
+3_Python_Agent/venv/
+3_Python_Agent/__pycache__/
+*.part*
+
+# -----------------------------
+# 4. Downloaded Test Files
+# -----------------------------
+*.mp4
+*.zip
+*.pdf
